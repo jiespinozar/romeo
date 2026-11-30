@@ -1,0 +1,224 @@
+{
+  "system": "Gaia-4",
+  "time_ref": 2457936.875,
+  "rv_trend_epoch": 2460300.0,
+  "rv_baseline_days": 1210.936065775808,
+  "priors": {
+    "K_p1": {
+      "distribution": "loguniform",
+      "hyperparameters": [
+        1.0,
+        2000.0
+      ]
+    },
+    "Omega_p1": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        0.0,
+        360.0
+      ]
+    },
+    "P_p1": {
+      "distribution": "loguniform",
+      "hyperparameters": [
+        100.0,
+        1000.0
+      ]
+    },
+    "cosi_p1": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        -1.0,
+        1.0
+      ]
+    },
+    "dec_off": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        -50.0,
+        50.0
+      ]
+    },
+    "flux_ratio_p1": {
+      "distribution": "fixed",
+      "hyperparameters": 0.0
+    },
+    "parallax": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        1.0,
+        50.0
+      ]
+    },
+    "phi_p1": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        0.0,
+        360.0
+      ]
+    },
+    "pmdec": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        -150.0,
+        150.0
+      ]
+    },
+    "pmra": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        -200.0,
+        100.0
+      ]
+    },
+    "ra_off": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        -50.0,
+        50.0
+      ]
+    },
+    "secosomega_p1": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        -1.0,
+        1.0
+      ]
+    },
+    "sesinomega_p1": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        -1.0,
+        1.0
+      ]
+    },
+    "sigma_w_Gaia": {
+      "distribution": "loguniform",
+      "hyperparameters": [
+        1e-05,
+        0.5
+      ]
+    },
+    "mu_FIES2021": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        -5000.0,
+        5000.0
+      ]
+    },
+    "sigma_w_FIES2021": {
+      "distribution": "loguniform",
+      "hyperparameters": [
+        0.1,
+        300.0
+      ]
+    },
+    "mu_HARPSN2012c": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        -5000.0,
+        5000.0
+      ]
+    },
+    "sigma_w_HARPSN2012c": {
+      "distribution": "loguniform",
+      "hyperparameters": [
+        0.1,
+        300.0
+      ]
+    },
+    "mu_HPF2022": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        -5000.0,
+        5000.0
+      ]
+    },
+    "sigma_w_HPF2022": {
+      "distribution": "loguniform",
+      "hyperparameters": [
+        0.1,
+        300.0
+      ]
+    },
+    "mu_NEID2022": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        -22900.0,
+        -12900.0
+      ]
+    },
+    "sigma_w_NEID2022": {
+      "distribution": "loguniform",
+      "hyperparameters": [
+        0.1,
+        300.0
+      ]
+    },
+    "mu_NEID2024": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        -22500.0,
+        -12500.0
+      ]
+    },
+    "sigma_w_NEID2024": {
+      "distribution": "loguniform",
+      "hyperparameters": [
+        0.1,
+        300.0
+      ]
+    },
+    "mu_NEID2025": {
+      "distribution": "uniform",
+      "hyperparameters": [
+        -22600.0,
+        -12600.0
+      ]
+    },
+    "sigma_w_NEID2025": {
+      "distribution": "loguniform",
+      "hyperparameters": [
+        0.1,
+        300.0
+      ]
+    }
+  },
+  "trend_priors": {
+    "rv_slope": {
+      "distribution": "normal",
+      "hyperparameters": [
+        0.0,
+        0.4129037148461393
+      ]
+    },
+    "rv_quad": {
+      "distribution": "normal",
+      "hyperparameters": [
+        0.0,
+        0.00034097895546748386
+      ]
+    },
+    "accra": {
+      "distribution": "normal",
+      "hyperparameters": [
+        0.0,
+        0.1
+      ]
+    },
+    "accdec": {
+      "distribution": "normal",
+      "hyperparameters": [
+        0.0,
+        0.1
+      ]
+    }
+  },
+  "stellar_mass_msun": 0.644,
+  "stellar_mass_sigma_msun": 0.027,
+  "expected_input_sha256": {
+    "Gaia-4.csv": "ba74c0e82d325e4c8195ef656b302c18e22984f8bac8f1a56b931ef01a1b53f7",
+    "Gaia-4.json": "231ebbe1960601475ba2843c818dad910d12992bb1ca3713d8db920e50dd3a80"
+  },
+  "configuration_note": "Current 2026-11-29 v2 priors, without rerunning a scientific fit. Model switches are in Example.ipynb."
+}
