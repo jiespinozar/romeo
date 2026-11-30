@@ -1,4 +1,4 @@
-# romeo
+# ROMEO
 
 Maintained by [Juan Ignacio Espinoza Retamal](https://github.com/jiespinozar).
 
