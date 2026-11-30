@@ -70,8 +70,7 @@ Check convergence, posterior support, and residuals before interpreting a fit.
 ## Acknowledgments
 
 The interface is inspired by `juliet`. The Gaia conventions and preparation
-workflow were developed with reference to `gaiamock` and Caleb Lammers's
-Gaia-4 example. Neither package is a fitting dependency of ROMEO.
+workflow were developed with reference to `gaiamock` and `gaiamockplus`. Neither package is a fitting dependency of ROMEO.
 Development, testing, and documentation were assisted by **OpenAI Codex**.
 Scientific decisions, validation, and responsibility remain with the human
 researchers. This acknowledgment does not designate an AI as a human author.
