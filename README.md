@@ -1,7 +1,5 @@
 # ROMEO
 
-Maintained by [Juan Ignacio Espinoza Retamal](https://github.com/jiespinozar).
-
 ROMEO fits Keplerian orbits jointly to radial velocities and Gaia along-scan
 astrometry. It uses dynamic nested sampling (`dynesty`), supports multiple
 planets and instrument groups, and marginalizes linear nuisance parameters
