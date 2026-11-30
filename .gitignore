@@ -15,3 +15,6 @@ outputs/
 *.pkl
 examples/data/*
 !examples/data/README.md
+
+!examples/data/Gaia-4.csv
+!examples/data/Gaia-4.json
